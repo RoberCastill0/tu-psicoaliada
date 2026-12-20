@@ -8,7 +8,12 @@
 //   - title:       nombre del servicio
 //   - description: descripción corta
 //   - prices:      lista de precios [{ amount: 'S/ 70', unit: 'por sesión' }]
+//                  Para mostrar un precio de lanzamiento, agrega oldAmount con el
+//                  precio regular (se muestra tachado):
+//                  { amount: 'S/ 40', oldAmount: 'S/ 50', unit: 'por sesión' }
 //   - extra:       (opcional) línea adicional, por ejemplo un paquete
+//   - extras:      (opcional) varias líneas adicionales con precio, por ejemplo
+//                  [{ label: 'Paquete de 4 sesiones', amount: 'S/ 160', oldAmount: 'S/ 220' }]
 //   - whatsappMessage: mensaje que se escribe al pulsar "Consultar"
 // ═══════════════════════════════════════════════════════════════
 
@@ -36,7 +41,7 @@ export const familyServices = {
       title: 'Orientación psicoeducativa para padres y familias',
       description:
         'Espacio de orientación sobre conducta, emociones, hábitos y acompañamiento en casa.',
-      prices: [{ amount: 'S/ 70', unit: 'por sesión' }],
+      prices: [{ amount: 'S/ 40', oldAmount: 'S/ 50', unit: 'por sesión (45 min)' }],
       whatsappMessage:
         'Hola Fátima, me interesa la Orientación psicoeducativa para padres y familias. ¿Me brindas más información?',
     },
@@ -45,7 +50,11 @@ export const familyServices = {
       title: 'Talleres focalizados para adolescentes',
       description:
         'Bienestar emocional, autoestima, habilidades sociales, hábitos y proyecto de vida.',
-      prices: [{ amount: 'S/ 150', unit: 'por taller grupal' }],
+      prices: [{ amount: 'S/ 30', oldAmount: 'S/ 40', unit: 'por taller grupal (60 min)' }],
+      extras: [
+        { label: 'Programa grupal de 4 sesiones (1 mes)', amount: 'S/ 110', oldAmount: 'S/ 140' },
+        { label: 'Programa grupal de 8 sesiones (1-2 meses)', amount: 'S/ 200', oldAmount: 'S/ 260' },
+      ],
       whatsappMessage:
         'Hola Fátima, me interesan los Talleres focalizados para adolescentes. ¿Me brindas más información?',
     },
@@ -53,8 +62,7 @@ export const familyServices = {
       icon: Brain,
       title: 'Talleres de estimulación cognitiva',
       description: 'Atención, memoria, organización y funciones ejecutivas.',
-      prices: [{ amount: 'S/ 80', unit: 'por sesión individual' }],
-      extra: 'Paquete de 4 sesiones: S/ 280',
+      prices: [{ amount: 'S/ 45', oldAmount: 'S/ 60', unit: 'por taller individual (45-50 min)' }],
       whatsappMessage:
         'Hola Fátima, me interesan los Talleres de estimulación cognitiva. ¿Me brindas más información?',
     },
@@ -62,7 +70,10 @@ export const familyServices = {
       icon: ClipboardList,
       title: 'Programa de hábitos y acompañamiento personal',
       description: 'Rutinas, motivación, seguimiento y herramientas prácticas.',
-      prices: [{ amount: 'S/ 120', unit: 'por paquete semanal' }],
+      prices: [{ amount: 'S/ 160', oldAmount: 'S/ 220', unit: 'programa individual de 4 sesiones (1 mes)' }],
+      extras: [
+        { label: 'Programa individual de 8 sesiones (1-2 meses)', amount: 'S/ 320', oldAmount: 'S/ 420' },
+      ],
       whatsappMessage:
         'Hola Fátima, me interesa el Programa de hábitos y acompañamiento personal. ¿Me brindas más información?',
     },
@@ -79,10 +90,7 @@ export const schoolServices = {
       icon: HeartHandshake,
       title: 'Charla para padres',
       description: 'Temas de crianza, emociones, límites, hábitos y bienestar.',
-      prices: [
-        { amount: 'S/ 180', unit: 'virtual' },
-        { amount: 'S/ 250', unit: 'presencial' },
-      ],
+      prices: [{ amount: 'S/ 150', oldAmount: 'S/ 200', unit: 'por charla (60 min)' }],
       whatsappMessage:
         'Hola Fátima, escribo de una institución educativa. Nos interesa una Charla para padres. ¿Nos brindas más información?',
     },

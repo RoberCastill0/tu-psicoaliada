@@ -92,10 +92,68 @@
   font-size: 1.6rem;
   color: var(--color-navy);
 }
-.service-card__price li span {
+.service-card__price li .service-card__unit {
   font-weight: 600;
   color: var(--color-muted);
   font-size: 0.92rem;
+}
+.service-card__price-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.4rem;
+}
+.service-card__badge {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--color-coral-600);
+  color: #fff;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.service-card__old {
+  font-family: var(--font-heading);
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--color-muted);
+  text-decoration: line-through;
+  text-decoration-color: var(--color-coral-600);
+  text-decoration-thickness: 2px;
+  margin-right: 0.15rem;
+}
+.service-card__old--sm {
+  font-size: 0.9rem;
+}
+.service-card__extras {
+  list-style: none;
+  margin: 0.5rem 0 0 !important;
+  padding: 0.5rem 0 0 !important;
+  border-top: 1px dashed rgba(11, 31, 75, 0.18);
+  display: flex !important;
+  flex-direction: column;
+  gap: 0.35rem !important;
+}
+.service-card__extras li {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 0.6rem;
+  font-size: 0.92rem;
+}
+.service-card__extras-label {
+  font-weight: 600;
+  color: var(--color-navy);
+}
+.service-card__extras-price {
+  white-space: nowrap;
+}
+.service-card__extras-price b {
+  font-family: var(--font-heading);
+  font-size: 1.05rem;
+  color: var(--color-navy);
 }
 .service-card__extra {
   margin: 0.5rem 0 0;
