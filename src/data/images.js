@@ -18,11 +18,11 @@ export const images = {
   },
   hero: {
     src: fatimaPrincipal,
-    alt: 'Fátima Martínez, bachiller en Psicología, sonriendo',
+    alt: 'Ps. Fátima Martínez, bachiller en Psicología, sonriendo',
   },
   profile: {
     src: fatimaPerfil,
-    alt: 'Fátima Martínez en su espacio de trabajo con materiales educativos',
+    alt: 'Ps. Fátima Martínez en su espacio de trabajo con materiales educativos',
   },
   families: {
     src: familiaAdolescentes,

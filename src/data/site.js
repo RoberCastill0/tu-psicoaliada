@@ -6,8 +6,8 @@
 
 export const brand = {
   name: 'Tu PsicoAliada',
-  owner: 'Fátima Martínez',
-  ownerShort: 'Fátima Martínez',
+  owner: 'Ps. Fátima Martínez',
+  ownerShort: 'Ps. Fátima Martínez',
   title: 'Bachiller en Psicología',
   tagline: 'Acompaño, escucho y transformo vidas',
   closingPhrase: 'Aprender, orientar y crecer con herramientas prácticas.',
