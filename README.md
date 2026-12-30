@@ -1,6 +1,6 @@
 # Tu PsicoAliada – Página web
 
-Página web de **Tu PsicoAliada** (Rosa Fátima Martínez Changana, Bachiller en Psicología):
+Página web de **Tu PsicoAliada** (Fátima Martínez, Bachiller en Psicología):
 psicoeducación, talleres y orientación para adolescentes, familias y docentes.
 
 Hecha con **React + Vite**, con CSS normal (sin frameworks de estilos). No depende de ninguna plataforma de IA.

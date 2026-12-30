@@ -18,7 +18,7 @@ export const images = {
   },
   hero: {
     src: fatimaPrincipal,
-    alt: 'Rosa Fátima Martínez Changana, bachiller en Psicología, sonriendo',
+    alt: 'Fátima Martínez, bachiller en Psicología, sonriendo',
   },
   profile: {
     src: fatimaPerfil,
